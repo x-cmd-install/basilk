@@ -44,6 +44,17 @@
     - thtrf@proton.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: basilk
+  visiblename: basilk
+  version: 0.2.1
+  origversion: null
+  status: newest
+  summary: Terminal User Interface (TUI) to manage your tasks with minimal kanban logic
+  maintainers:
+    - thtrf@proton.me
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: basilk
   visiblename: basilk
