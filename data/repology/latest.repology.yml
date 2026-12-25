@@ -66,3 +66,16 @@
     - thtrf@proton.me
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: basilk
+  binname: basilk
+  visiblename: basilk
+  version: 0.2.1
+  origversion: 0.2.1-1
+  status: newest
+  summary: A TUI to manage your tasks with minimal kanban logic
+  maintainers:
+    - orhun@aur
+  licenses:
+    - Apache-2.0
+    - MIT
